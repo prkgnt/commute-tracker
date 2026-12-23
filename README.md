@@ -1,37 +1,50 @@
 # 출퇴근 기록
 
-**맥 메뉴 막대와 아이폰에서 함께 쓰는 출퇴근 기록 앱**
+**퇴근하고 다시 출근하는 사람들을 위한 작업 시간 기록 앱**
 
-출근할 때 한 번, 퇴근할 때 한 번 누르면 쉰 시간을 뺀 실제 근무 시간을 계산합니다. 회원 가입도 서버도 없고, 기록은 내 맥에 파일 하나로 남습니다.
+바이브 코딩은 시작이 쉬운 만큼 딴 길로 새기도 쉽습니다. AI가 답하는 사이 유튜브를 켜고, 프로젝트는 세 개로 늘고, 이번 주에 얼마나 했는지는 기억나지 않습니다.
+
+그래서 개인 프로젝트에도 **출근 버튼**을 달았습니다. 누르면 작업 시작입니다. 그때부터 메뉴 막대에 오늘 쌓은 시간이 보입니다.
+
+<img src="docs/menubar.png" alt="맥 메뉴 막대에 표시된 오늘 작업 시간 0:58" width="138">
 
 [설치](#설치) · [아이폰 연동](#아이폰-연동) · [자주 묻는 질문](#자주-묻는-질문) · [English](#english)
 
-![캘린더로 본 한 달 기록](docs/calendar.png)
+![저녁과 주말에 쌓은 한 달 작업 기록](docs/calendar.png)
 
-## 이런 분께 맞습니다
+## 이렇게 도와줍니다
 
-- 출퇴근 시각이 매일 달라서 **오늘 몇 시에 퇴근하면 8시간인지** 궁금한 분
-- 이번 주와 이번 달에 몇 시간 일했는지 직접 챙겨야 하는 분
-- 근무 기록을 회사 시스템과 별개로 갖고 있고 싶은 분
+**시작을 분명하게.** 출근을 누르는 순간부터 작업 시간입니다. 할 일을 고르거나 프로젝트를 설정하는 단계는 없습니다.
 
-혼자 쓰는 앱입니다. 팀원 근태를 관리하는 기능은 없습니다.
+**지금 작업 중이라는 걸 잊지 않게.** 에디터를 보든 AI의 답을 기다리든, 메뉴 막대에 `0:58`처럼 오늘 작업한 시간이 떠 있습니다. 자리를 비울 때 외출을 누르면 그 시간은 빠집니다.
+
+**이번 주 목표가 보이게.** “주 15시간”처럼 목표를 정하면 얼마나 채웠고 얼마나 남았는지 보여 줍니다.
+
+**쉬어 간 날도 보이게.** 캘린더에 작업한 날과 비어 있는 날이 한눈에 들어옵니다.
+
+집중 타이머나 사이트 차단 기능은 없습니다. 시작한 시각과 쌓인 시간을 계속 보여 줄 뿐입니다.
+
+## 이런 하루에 씁니다
+
+| 시각 | 하는 일 |
+|---|---|
+| 21:10 | 퇴근하고 노트북을 열어 **출근** |
+| 22:30 | 머리 식히러 나가면서 아이폰으로 **외출**, 돌아와서 **복귀** |
+| 00:30 | 배포하고 **퇴근**. 자정을 넘겨도 어제 시작한 작업으로 계산 |
+
+퇴근을 눌렀는데 아이디어가 떠올랐다면 같은 날에는 **퇴근 취소**로 이어서 하면 됩니다. 그사이 쉰 시간은 외출로 처리됩니다.
 
 ## 기능
 
-**기록**
-- 메뉴 막대나 앱 창에서 출근, 퇴근, 점심, 저녁, 외출을 기록합니다.
-- 메뉴 막대에 오늘 일한 시간이 계속 표시됩니다.
-- 잘못 누른 기록은 나중에 고칠 수 있습니다. 빠뜨린 날은 **기록 추가**(단축키 `N`)로 채웁니다.
+- 메뉴 막대, 앱 창, 아이폰에서 출근·퇴근·점심·저녁·외출 기록
+- 쉰 시간을 뺀 작업 시간 계산, 자정을 넘기는 작업 지원
+- 주간·월간 목표와 진행률, 8시간 기준 퇴근 예정 시각
+- 한 달 기록을 목록이나 캘린더로 보고 고치기 (기록 추가 단축키 `N`)
+- 복귀를 잊은 채 8시간이 넘으면, 휴식을 시작한 시각에 퇴근한 것으로 자동 정리
+- CSV 내보내기, JSON 백업과 복원
+- 회원 가입과 서버 없음. 기록은 내 맥에 파일 하나로 저장
 
-**계산**
-- 8시간을 채우는 퇴근 예정 시각을 알려 줍니다.
-- 주간·월간 목표 시간 대비 얼마나 일했는지 보여 줍니다.
-- 자정을 넘긴 근무는 출근한 날의 기록으로 계산합니다.
-- 휴식에서 8시간 넘게 돌아오지 않으면, 휴식을 시작한 시각에 퇴근한 것으로 정리합니다.
-
-**보기와 내보내기**
-- 한 달 기록을 목록이나 캘린더로 봅니다. 캘린더에서는 빠뜨린 날이 바로 보이고, 날짜를 누르면 기록을 추가하거나 고칠 수 있습니다.
-- 월별 CSV로 내보내고, 전체 기록을 JSON으로 백업하고 복원합니다.
+물론 회사 출퇴근을 기록하는 데 써도 됩니다.
 
 <details>
 <summary>목록 화면 보기</summary>
@@ -106,6 +119,12 @@ open "/Applications/출퇴근 기록.app"
 **단축어에 ‘맥에 반영되기를 기다리는 중’이라고 나와요.**
 맥이 꺼져 있거나 앱이 실행 중이 아닐 때 그렇습니다. 누른 시각은 저장되어 있으니 다시 누르지 않아도 됩니다.
 
+**프로젝트별로 시간을 나눌 수 있나요?**
+아직 안 됩니다. 하루에 기록 하나로, 그날 작업한 시간을 모두 합쳐 보여 줍니다.
+
+**왜 ‘출근’과 ‘퇴근’인가요?**
+개인 프로젝트는 시작도 끝도 흐려지기 쉬워서입니다. 출근이 있으면 시작하게 되고, 퇴근이 있으면 쉴 수 있습니다.
+
 **점심시간은 자동으로 빠지나요?**
 아니요. 직접 기록한 휴식만 뺍니다.
 
@@ -128,11 +147,11 @@ npm run tauri dev                   # 앱으로 실행 (실제 기록 파일을 
 | `shortcuts/make_shortcut.py` | 아이폰 단축어 원본과 서명 방법 |
 | `DESIGN.md` | 디자인 기준 |
 
-버그 제보와 제안은 [Issues](https://github.com/prkgnt/commute-tracker/issues)에 남겨 주세요. 코드를 보내실 때는 테스트가 통과하는지 확인해 주세요.
+이 앱도 AI와 함께 만들었습니다. 버그 제보와 제안은 [Issues](https://github.com/prkgnt/commute-tracker/issues)에 남겨 주세요. 코드를 보내실 때는 테스트가 통과하는지 확인해 주세요.
 
 ## English
 
-A personal work-hours tracker for the macOS menu bar, with an iPhone companion built on Apple Shortcuts. Clock in and out, log breaks, see when you will reach eight hours, and review the month as a list or calendar. No account and no server: records live in one local JSON file, and iPhone entries travel through your own iCloud Drive. The interface is currently Korean only. To install, follow the build commands [above](#설치).
+A clock-in button for your side projects. Press it when you sit down to build, and today's hours stay in your macOS menu bar while you code or wait for your AI to answer. Log breaks, set a weekly goal, and see which days you showed up on a calendar. There is no focus timer or site blocker, just a clear start and a visible count. An Apple Shortcut lets you clock in and out from your iPhone. No account and no server: records live in one local JSON file, and iPhone entries travel through your own iCloud Drive. The interface is currently Korean only. To install, follow the build commands [above](#설치).
 
 ## 라이선스
 
