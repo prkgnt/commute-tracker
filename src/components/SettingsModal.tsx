@@ -211,7 +211,7 @@ export function SettingsModal({
       setPhoneLinked(true);
       setPhoneMessage({
         kind: "guide",
-        text: "단축어 앱에 뜬 창에서 ‘단축어 추가’를 눌러주세요. 잠시 뒤 아이폰 단축어 앱에도 나타나요.",
+        text: "단축어 앱에 뜬 창에서 ‘단축어 추가’를 눌러주세요. 잠시 뒤 아이폰 단축어 앱에도 나타나요. 안 보이면 두 기기에서 단축어의 iCloud 동기화가 켜져 있는지 확인해주세요.",
       });
     } catch (err) {
       setPhoneMessage({
